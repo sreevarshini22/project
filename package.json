@@ -1,0 +1,24 @@
+{
+  "name": "sahasi-voice-aid-main",
+  "version": "1.0.0",
+  "description": "Sahasi voice-aid alert system",
+  "main": "server.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "lovable-tagger": "^1.1.11",
+    "twilio": "^5.10.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react-swc": "^4.2.0",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.10",
+    "vite": "^7.1.12"
+  }
+}
